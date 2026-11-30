@@ -1,0 +1,6 @@
+{
+  "name": "OutStation Pulse",
+  "description": "Official tracker for Indian pop boy band OutStation covering daily Spotify streams, YouTube views, award nominations, and daily updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

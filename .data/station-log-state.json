@@ -1,0 +1,1248 @@
+{
+  "appName": "Station Log",
+  "bandName": "OutStation",
+  "tagline": "Five voices from five cities outside Mumbai—forging contemporary Indian pop under Grammy-nominated songwriter Savan Kotecha, Visva Records, and Republic Records.",
+  "debutDate": "2025-11-18",
+  "labelLine": "Visva Records · Republic Records · Universal Music India",
+  "mentor": "Savan Kotecha (Executive Mentor)",
+  "lastUpdatedIso": "2026-11-30T16:28:47.987Z",
+  "lastAutoSyncDateIST": "2026-11-30",
+  "autoSyncCadence": "Live YouTube + Spotify + Apple Music + Discord + Press Sync",
+  "kpis": {
+    "monthlyListeners": 820000,
+    "spotifyFollowers": 59320,
+    "spotifyPopularityScore": 50,
+    "youtubeSubscribers": 126000,
+    "youtubeTotalVideoCount": 525,
+    "liveYoutubeTrackedTotal": 15977773,
+    "trackedMilestones": 7,
+    "viralPeak": "#1 Spotify Viral Charts India"
+  },
+  "members": [
+    {
+      "id": "mashaal",
+      "name": "Mashaal Shaikh",
+      "hometown": "Goa",
+      "role": "Vocals",
+      "highlight": "Discovered through Savan Kotecha’s nationwide I-Pop talent search."
+    },
+    {
+      "id": "bhuvan",
+      "name": "Bhuvan Shetty",
+      "hometown": "Udupi, Karnataka",
+      "role": "Vocals & Acoustic Guitar",
+      "highlight": "Anchors live acoustic sets and stage guitar arrangements."
+    },
+    {
+      "id": "kurien",
+      "name": "Kurien Sebastian",
+      "hometown": "Delhi / Kerala",
+      "role": "Vocals & Harmonies",
+      "highlight": "Contributes five-part vocal harmonies and upper-register leads."
+    },
+    {
+      "id": "hemang",
+      "name": "Hemang Singh",
+      "hometown": "Prayagraj",
+      "role": "Vocals & Production",
+      "highlight": "Shapes modern pop and electronic production textures."
+    },
+    {
+      "id": "shayan",
+      "name": "Shayan Pattem",
+      "hometown": "Hyderabad",
+      "role": "Vocals & Arrangement",
+      "highlight": "Blends contemporary R&B phrasing with Hindi pop melodies."
+    }
+  ],
+  "tracks": [
+    {
+      "id": "tum-se",
+      "title": "Tum Se",
+      "spotifyTrackId": "1QNI17b6WjGs8WEfjYMwep",
+      "spotifyUrl": "https://open.spotify.com/track/1QNI17b6WjGs8WEfjYMwep",
+      "appleMusicUrl": "https://music.apple.com/in/artist/outstation/1078159047",
+      "mystreamcountUrl": "https://www.mystreamcount.com/track/1QNI17b6WjGs8WEfjYMwep",
+      "streamcloutUrl": "https://streamclout.io/track/tum-se/1QNI17b6WjGs8WEfjYMwep",
+      "releaseType": "Single",
+      "project": "Debut Single / You Are Now Heading: OutStation",
+      "releaseDate": "2025-11-17",
+      "spotifyTotalLabel": "8.85M+ reported milestone · Check StreamClout",
+      "spotifyPopularRank": 2,
+      "spotifyPopularityScore": 58,
+      "spotifyPeak": "#1 Spotify Viral Charts India",
+      "youtubeViews": 6202955,
+      "youtubeViewsLabel": "1.65M MV · 3.83M Audio",
+      "youtubeFormat": "Official MV + Official Audio + Lyric Video",
+      "youtubeUrl": "https://www.youtube.com/watch?v=b7nGAlhFN-Q",
+      "youtubeVideos": [
+        {
+          "videoId": "b7nGAlhFN-Q",
+          "label": "Tum Se (Official Music Video)",
+          "kind": "MV",
+          "views": 1647509,
+          "url": "https://www.youtube.com/watch?v=b7nGAlhFN-Q"
+        },
+        {
+          "videoId": "9c14aSC2Llc",
+          "label": "Tum Se (Official Audio)",
+          "kind": "Audio",
+          "views": 3832042,
+          "url": "https://www.youtube.com/watch?v=9c14aSC2Llc"
+        },
+        {
+          "videoId": "sIveLwcQc30",
+          "label": "Tum Se (Official Lyric Video)",
+          "kind": "Lyric",
+          "views": 723404,
+          "url": "https://www.youtube.com/watch?v=sIveLwcQc30"
+        }
+      ],
+      "verificationSource": "YouTube Live (2026-11-30) + Spotify",
+      "topMarkets": [
+        "Mumbai, IN",
+        "Delhi NCR, IN",
+        "Bengaluru, IN",
+        "Guwahati, IN"
+      ],
+      "coverImage": "/src/assets/images/tum_se_real.jpg"
+    },
+    {
+      "id": "kho-sa-gaya-hoon",
+      "title": "Kho Sa Gaya Hoon",
+      "spotifyTrackId": "6f4j8tJbdca1JAjbxCpH3G",
+      "spotifyUrl": "https://open.spotify.com/track/6f4j8tJbdca1JAjbxCpH3G",
+      "appleMusicUrl": "https://music.apple.com/in/artist/outstation/1078159047",
+      "mystreamcountUrl": "https://www.mystreamcount.com/track/6f4j8tJbdca1JAjbxCpH3G",
+      "streamcloutUrl": "https://streamclout.io/track/kho-sa-gaya-hoon/6f4j8tJbdca1JAjbxCpH3G",
+      "releaseType": "Single",
+      "project": "You Are Now Heading: OutStation",
+      "releaseDate": "2026-08-05",
+      "spotifyTotalLabel": "2.62M+ reported milestone · Check StreamClout",
+      "spotifyPopularRank": 1,
+      "spotifyPopularityScore": 58,
+      "spotifyPeak": "#1 OutStation Spotify Popular",
+      "youtubeViews": 2269438,
+      "youtubeViewsLabel": "1.55M Audio · 683.2K Edit",
+      "youtubeFormat": "Official Audio + Lost In You Edit + Live Delhi",
+      "youtubeUrl": "https://www.youtube.com/watch?v=hUn7zwCwPOw",
+      "youtubeVideos": [
+        {
+          "videoId": "RSHjMQeSfQY",
+          "label": "Kho Sa Gaya Hoon (Official Audio)",
+          "kind": "Audio",
+          "views": 1550275,
+          "url": "https://www.youtube.com/watch?v=RSHjMQeSfQY"
+        },
+        {
+          "videoId": "hUn7zwCwPOw",
+          "label": "Lost In You (after dark edit)",
+          "kind": "Edit",
+          "views": 683207,
+          "url": "https://www.youtube.com/watch?v=hUn7zwCwPOw"
+        },
+        {
+          "videoId": "QKkNX-MndUU",
+          "label": "Live from The Friend Zone Delhi",
+          "kind": "Live",
+          "views": 35956,
+          "url": "https://www.youtube.com/watch?v=QKkNX-MndUU"
+        }
+      ],
+      "verificationSource": "YouTube Live (2026-11-30) + Spotify",
+      "topMarkets": [
+        "Mumbai, IN",
+        "Delhi NCR, IN",
+        "Bengaluru, IN",
+        "Hyderabad, IN"
+      ],
+      "coverImage": "/src/assets/images/dilhaara_real.jpg"
+    },
+    {
+      "id": "aaj-kal",
+      "title": "Aaj Kal",
+      "spotifyTrackId": "7KLNJb5wTMkv3sWljtx49p",
+      "spotifyUrl": "https://open.spotify.com/track/7KLNJb5wTMkv3sWljtx49p",
+      "appleMusicUrl": "https://music.apple.com/in/artist/outstation/1078159047",
+      "mystreamcountUrl": "https://www.mystreamcount.com/track/7KLNJb5wTMkv3sWljtx49p",
+      "streamcloutUrl": "https://streamclout.io/track/aaj-kal/7KLNJb5wTMkv3sWljtx49p",
+      "releaseType": "Single",
+      "project": "Aaj Kal / Reworked Aaj/Kal on Mixtape",
+      "releaseDate": "2026-04-03",
+      "spotifyTotalLabel": "2.05M+ reported milestone · Check StreamClout",
+      "spotifyPopularRank": 7,
+      "spotifyPopularityScore": 51,
+      "spotifyPeak": "#7 OutStation Spotify Popular",
+      "youtubeViews": 2199927,
+      "youtubeViewsLabel": "967.8K MV · 1.23M Audio",
+      "youtubeFormat": "Official Music Video + Official Audio",
+      "youtubeUrl": "https://www.youtube.com/watch?v=jhgw8DEUCxs",
+      "youtubeVideos": [
+        {
+          "videoId": "jhgw8DEUCxs",
+          "label": "Aaj Kal (Official Music Video)",
+          "kind": "MV",
+          "views": 967789,
+          "url": "https://www.youtube.com/watch?v=jhgw8DEUCxs"
+        },
+        {
+          "videoId": "5Z9vS5BtS00",
+          "label": "Aaj Kal (Official Audio)",
+          "kind": "Audio",
+          "views": 1232138,
+          "url": "https://www.youtube.com/watch?v=5Z9vS5BtS00"
+        }
+      ],
+      "verificationSource": "YouTube Live (2026-11-30) + Spotify",
+      "topMarkets": [
+        "Mumbai, IN",
+        "Delhi NCR, IN",
+        "Guwahati, IN"
+      ],
+      "coverImage": "/src/assets/images/aaj_kal_real.jpg"
+    },
+    {
+      "id": "dilhaara",
+      "title": "Dilhaara",
+      "spotifyTrackId": "43RMan6JJampgJy3u7Dqjj",
+      "spotifyUrl": "https://open.spotify.com/track/43RMan6JJampgJy3u7Dqjj",
+      "appleMusicUrl": "https://music.apple.com/in/artist/outstation/1078159047",
+      "mystreamcountUrl": "https://www.mystreamcount.com/track/43RMan6JJampgJy3u7Dqjj",
+      "streamcloutUrl": "https://streamclout.io/track/dilhaara/43RMan6JJampgJy3u7Dqjj",
+      "soundchartsUrl": "https://app.soundcharts.com/app/song/9564f08c-41df-45fd-b5ab-0dc73724ead8/trends",
+      "releaseType": "Mixtape Track",
+      "project": "You Are Now Heading: OutStation (Focus Single)",
+      "releaseDate": "2026-11-19",
+      "spotifyTotalLabel": "Focus Single · Check StreamClout / Soundcharts",
+      "spotifyPopularRank": 4,
+      "spotifyPopularityScore": null,
+      "spotifyPeak": "#4 OutStation Spotify Popular · 1.09M+ MV",
+      "youtubeViews": 1367956,
+      "youtubeViewsLabel": "1.10M MV · 272.1K Audio",
+      "youtubeFormat": "Official Music Video + Official Audio",
+      "youtubeUrl": "https://www.youtube.com/watch?v=2w3zFFzKyjU",
+      "youtubeVideos": [
+        {
+          "videoId": "2w3zFFzKyjU",
+          "label": "Dilhaara (Official Music Video)",
+          "kind": "MV",
+          "views": 1095816,
+          "url": "https://www.youtube.com/watch?v=2w3zFFzKyjU"
+        },
+        {
+          "videoId": "fiiS_KfWiY0",
+          "label": "Dilhaara (Official Audio)",
+          "kind": "Audio",
+          "views": 272140,
+          "url": "https://www.youtube.com/watch?v=fiiS_KfWiY0"
+        }
+      ],
+      "verificationSource": "YouTube Live (2026-11-30) + Spotify",
+      "topMarkets": [
+        "Mumbai, IN",
+        "Delhi NCR, IN",
+        "Guwahati, IN",
+        "UAE / Diaspora"
+      ],
+      "coverImage": "/src/assets/images/dilhaara_mv_real.jpg"
+    },
+    {
+      "id": "khoya",
+      "title": "Khoya",
+      "spotifyTrackId": "7u17DXF5DxhmP8hm63yqJm",
+      "spotifyUrl": "https://open.spotify.com/track/7u17DXF5DxhmP8hm63yqJm",
+      "appleMusicUrl": "https://music.apple.com/in/artist/outstation/1078159047",
+      "mystreamcountUrl": "https://www.mystreamcount.com/track/7u17DXF5DxhmP8hm63yqJm",
+      "streamcloutUrl": "https://streamclout.io/track/khoya/7u17DXF5DxhmP8hm63yqJm",
+      "releaseType": "Single",
+      "project": "Foundational Catalog / Mixtape",
+      "releaseDate": "2026-07-30",
+      "spotifyTotalLabel": "1.63M+ reported milestone · Check StreamClout",
+      "spotifyPopularRank": 5,
+      "spotifyPopularityScore": null,
+      "spotifyPeak": "#5 OutStation Spotify Popular",
+      "youtubeViews": 1320567,
+      "youtubeViewsLabel": "535.5K MV · 688.8K Audio",
+      "youtubeFormat": "Lost Official MV + Official Audio + Prep Edit",
+      "youtubeUrl": "https://www.youtube.com/watch?v=91Z3Dv8r7Ug",
+      "youtubeVideos": [
+        {
+          "videoId": "91Z3Dv8r7Ug",
+          "label": "Lost / Khoya (Official Music Video)",
+          "kind": "MV",
+          "views": 535527,
+          "url": "https://www.youtube.com/watch?v=91Z3Dv8r7Ug"
+        },
+        {
+          "videoId": "NBVnJl1HjPs",
+          "label": "Khoya (Official Audio)",
+          "kind": "Audio",
+          "views": 688828,
+          "url": "https://www.youtube.com/watch?v=NBVnJl1HjPs"
+        },
+        {
+          "videoId": "2SlrXAFsoMg",
+          "label": "Khoya (after prep edit)",
+          "kind": "Edit",
+          "views": 96212,
+          "url": "https://www.youtube.com/watch?v=2SlrXAFsoMg"
+        }
+      ],
+      "verificationSource": "YouTube Live (2026-11-30) + Spotify",
+      "topMarkets": [
+        "Mumbai, IN",
+        "Delhi NCR, IN",
+        "Bengaluru, IN"
+      ]
+    },
+    {
+      "id": "homecoming",
+      "title": "homecoming",
+      "spotifyTrackId": "2SD38EjXODH6nhJ4SmeeD8",
+      "spotifyUrl": "https://open.spotify.com/track/2SD38EjXODH6nhJ4SmeeD8",
+      "appleMusicUrl": "https://music.apple.com/in/artist/outstation/1078159047",
+      "mystreamcountUrl": "https://www.mystreamcount.com/track/2SD38EjXODH6nhJ4SmeeD8",
+      "streamcloutUrl": "https://streamclout.io/track/homecoming/2SD38EjXODH6nhJ4SmeeD8",
+      "releaseType": "Single",
+      "project": "Homecoming EP & Mixtape (Home//Coming)",
+      "releaseDate": "2026-06-09",
+      "spotifyTotalLabel": "1.69M+ reported milestone · Check StreamClout",
+      "spotifyPopularRank": 6,
+      "spotifyPopularityScore": 40,
+      "spotifyPeak": "#6 OutStation Spotify Popular",
+      "youtubeViews": 1194600,
+      "youtubeViewsLabel": "448.8K MV · 745.8K Audio",
+      "youtubeFormat": "Official Music Video + Official Audio",
+      "youtubeUrl": "https://www.youtube.com/watch?v=GDP7wjBBeOA",
+      "youtubeVideos": [
+        {
+          "videoId": "GDP7wjBBeOA",
+          "label": "Homecoming (Official Music Video)",
+          "kind": "MV",
+          "views": 448757,
+          "url": "https://www.youtube.com/watch?v=GDP7wjBBeOA"
+        },
+        {
+          "videoId": "SMfFNjH6qt4",
+          "label": "homecoming (Official Audio)",
+          "kind": "Audio",
+          "views": 745843,
+          "url": "https://www.youtube.com/watch?v=SMfFNjH6qt4"
+        }
+      ],
+      "verificationSource": "YouTube Live (2026-11-30) + Spotify",
+      "topMarkets": [
+        "Mumbai, IN",
+        "Goa, IN",
+        "Hyderabad, IN",
+        "Udupi, IN"
+      ]
+    },
+    {
+      "id": "kuch-toh-hai-yahan",
+      "title": "Kuch Toh Hai Yahan",
+      "spotifyTrackId": "6Lfn1GiEJZB4XSvDpRpbWV",
+      "spotifyUrl": "https://open.spotify.com/track/6Lfn1GiEJZB4XSvDpRpbWV",
+      "appleMusicUrl": "https://music.apple.com/in/artist/outstation/1078159047",
+      "mystreamcountUrl": "https://www.mystreamcount.com/track/6Lfn1GiEJZB4XSvDpRpbWV",
+      "streamcloutUrl": "https://streamclout.io/track/kuch-toh-hai-yahan/6Lfn1GiEJZB4XSvDpRpbWV",
+      "releaseType": "Mixtape Track",
+      "project": "You Are Now Heading: OutStation (KTHY)",
+      "releaseDate": "2026-09-16",
+      "spotifyTotalLabel": "847K+ reported milestone · Check StreamClout",
+      "spotifyPopularRank": 3,
+      "spotifyPopularityScore": 55,
+      "spotifyPeak": "#3 OutStation Spotify Popular",
+      "youtubeViews": 558925,
+      "youtubeViewsLabel": "341.6K Audio · 217.3K Edit",
+      "youtubeFormat": "Official Audio + Something Is Here Edit",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0bvtbpowxpc",
+      "youtubeVideos": [
+        {
+          "videoId": "KqOPortwoQg",
+          "label": "Kuch Toh Hai Yahan (Official Audio)",
+          "kind": "Audio",
+          "views": 341588,
+          "url": "https://www.youtube.com/watch?v=KqOPortwoQg"
+        },
+        {
+          "videoId": "0bvtbpowxpc",
+          "label": "Something Is Here (after time edit)",
+          "kind": "Edit",
+          "views": 217337,
+          "url": "https://www.youtube.com/watch?v=0bvtbpowxpc"
+        }
+      ],
+      "verificationSource": "YouTube Live (2026-11-30) + Spotify",
+      "topMarkets": [
+        "Delhi NCR, IN",
+        "Mumbai, IN",
+        "Hyderabad, IN"
+      ]
+    },
+    {
+      "id": "dil-ke-apne-paas",
+      "title": "Dil Ke Apne Paas",
+      "spotifyTrackId": "2JbTUlNwuHLPwvsNvUNDVD",
+      "spotifyUrl": "https://open.spotify.com/track/2JbTUlNwuHLPwvsNvUNDVD",
+      "appleMusicUrl": "https://music.apple.com/in/artist/outstation/1078159047",
+      "mystreamcountUrl": "https://www.mystreamcount.com/track/2JbTUlNwuHLPwvsNvUNDVD",
+      "streamcloutUrl": "https://streamclout.io/track/dil-ke-apne-paas/2JbTUlNwuHLPwvsNvUNDVD",
+      "releaseType": "Mixtape Track",
+      "project": "You Are Now Heading: OutStation (12-Track Mixtape)",
+      "releaseDate": "2026-11-19",
+      "spotifyTotalLabel": "Spotify #9 Popular · Check StreamClout",
+      "spotifyPopularRank": 9,
+      "spotifyPopularityScore": null,
+      "spotifyPeak": "#9 OutStation Spotify Popular · Afro-Pop Cut",
+      "youtubeViews": 307360,
+      "youtubeViewsLabel": "277.7K Audio · 29.6K Short",
+      "youtubeFormat": "Official Audio + Promo Short",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1CL0t_THvZc",
+      "youtubeVideos": [
+        {
+          "videoId": "1CL0t_THvZc",
+          "label": "Dil Ke Apne Paas (Official Audio)",
+          "kind": "Audio",
+          "views": 277732,
+          "url": "https://www.youtube.com/watch?v=1CL0t_THvZc"
+        },
+        {
+          "videoId": "wGkNG-RhWek",
+          "label": "Dil Ke Apne Paas Loop Short",
+          "kind": "Short",
+          "views": 29628,
+          "url": "https://www.youtube.com/watch?v=wGkNG-RhWek"
+        }
+      ],
+      "verificationSource": "YouTube Live (2026-11-30) + Spotify",
+      "topMarkets": [
+        "Mumbai, IN",
+        "Bengaluru, IN",
+        "Delhi NCR, IN"
+      ],
+      "coverImage": "/src/assets/images/dilhaara_real.jpg"
+    },
+    {
+      "id": "tum-se-acoustic",
+      "title": "Tum Se (Acoustic)",
+      "spotifyTrackId": "2aNxqC9XcqksihGdjLiMbA",
+      "spotifyUrl": "https://open.spotify.com/track/2aNxqC9XcqksihGdjLiMbA",
+      "appleMusicUrl": "https://music.apple.com/in/artist/outstation/1078159047",
+      "mystreamcountUrl": "https://www.mystreamcount.com/track/2aNxqC9XcqksihGdjLiMbA",
+      "streamcloutUrl": "https://streamclout.io/track/tum-se-acoustic/2aNxqC9XcqksihGdjLiMbA",
+      "releaseType": "Acoustic / Alt",
+      "project": "Tum Se Acoustic Edition / Mixtape",
+      "releaseDate": "2026-03-16",
+      "spotifyTotalLabel": "Spotify #8 Popular · Check StreamClout",
+      "spotifyPopularRank": 8,
+      "spotifyPopularityScore": null,
+      "spotifyPeak": "#8 OutStation Spotify Popular",
+      "youtubeViews": 185092,
+      "youtubeViewsLabel": "185.1K MV",
+      "youtubeFormat": "Official Acoustic Video",
+      "youtubeUrl": "https://www.youtube.com/watch?v=vzg3pvuFlZU",
+      "youtubeVideos": [
+        {
+          "videoId": "vzg3pvuFlZU",
+          "label": "Tum Se (Acoustic) Official Video",
+          "kind": "MV",
+          "views": 185092,
+          "url": "https://www.youtube.com/watch?v=vzg3pvuFlZU"
+        }
+      ],
+      "verificationSource": "YouTube Live (2026-11-30) + Spotify",
+      "topMarkets": [
+        "Mumbai, IN",
+        "Delhi NCR, IN",
+        "Pune, IN",
+        "Bengaluru, IN"
+      ],
+      "coverImage": "/src/assets/images/tum_se_real.jpg"
+    },
+    {
+      "id": "aaj-kal-alt",
+      "title": "Aaj/Kal",
+      "spotifyTrackId": "1rfb1kHTFMQW9yIGPMExRC",
+      "spotifyUrl": "https://open.spotify.com/track/1rfb1kHTFMQW9yIGPMExRC",
+      "appleMusicUrl": "https://music.apple.com/in/artist/outstation/1078159047",
+      "mystreamcountUrl": "https://www.mystreamcount.com/track/1rfb1kHTFMQW9yIGPMExRC",
+      "streamcloutUrl": "https://streamclout.io/track/aaj-kal/1rfb1kHTFMQW9yIGPMExRC",
+      "releaseType": "Acoustic / Alt",
+      "project": "You Are Now Heading: OutStation (Mixtape Rework)",
+      "releaseDate": "2026-11-19",
+      "spotifyTotalLabel": "Spotify #10 Popular · Check StreamClout",
+      "spotifyPopularRank": 10,
+      "spotifyPopularityScore": null,
+      "spotifyPeak": "#10 OutStation Spotify Popular",
+      "youtubeViews": 155772,
+      "youtubeViewsLabel": "155.8K Audio",
+      "youtubeFormat": "Official Mixtape Audio",
+      "youtubeUrl": "https://www.youtube.com/watch?v=iGXVmDKzuUE",
+      "youtubeVideos": [
+        {
+          "videoId": "iGXVmDKzuUE",
+          "label": "Aaj/Kal (Official Audio)",
+          "kind": "Audio",
+          "views": 155772,
+          "url": "https://www.youtube.com/watch?v=iGXVmDKzuUE"
+        }
+      ],
+      "verificationSource": "YouTube Live (2026-11-30) + Spotify",
+      "topMarkets": [
+        "Mumbai, IN",
+        "Delhi NCR, IN",
+        "Bengaluru, IN"
+      ],
+      "coverImage": "/src/assets/images/aaj_kal_real.jpg"
+    },
+    {
+      "id": "home-coming-alt",
+      "title": "Home//Coming",
+      "spotifyTrackId": "70TGFqerbFr570tN3WQs55",
+      "spotifyUrl": "https://open.spotify.com/track/70TGFqerbFr570tN3WQs55",
+      "appleMusicUrl": "https://music.apple.com/in/artist/outstation/1078159047",
+      "mystreamcountUrl": "https://www.mystreamcount.com/track/70TGFqerbFr570tN3WQs55",
+      "streamcloutUrl": "https://streamclout.io/track/home-coming/70TGFqerbFr570tN3WQs55",
+      "releaseType": "Acoustic / Alt",
+      "project": "You Are Now Heading: OutStation (Mixtape Rework)",
+      "releaseDate": "2026-11-19",
+      "spotifyTotalLabel": "Mixtape Track 4 · Check StreamClout",
+      "spotifyPopularityScore": null,
+      "spotifyPeak": "You Are Now Heading: OutStation Track 4",
+      "youtubeViews": 138440,
+      "youtubeViewsLabel": "138.4K Audio",
+      "youtubeFormat": "Official Mixtape Audio",
+      "youtubeUrl": "https://www.youtube.com/watch?v=faXRAm30_R8",
+      "youtubeVideos": [
+        {
+          "videoId": "faXRAm30_R8",
+          "label": "Home//Coming (Official Audio)",
+          "kind": "Audio",
+          "views": 138440,
+          "url": "https://www.youtube.com/watch?v=faXRAm30_R8"
+        }
+      ],
+      "verificationSource": "YouTube Live (2026-11-30) + Spotify",
+      "topMarkets": [
+        "Mumbai, IN",
+        "Goa, IN",
+        "Hyderabad, IN"
+      ]
+    },
+    {
+      "id": "kthy-alt",
+      "title": "KTHY",
+      "spotifyTrackId": "2DzSYOTW6zYwLyzjReBBee",
+      "spotifyUrl": "https://open.spotify.com/track/2DzSYOTW6zYwLyzjReBBee",
+      "appleMusicUrl": "https://music.apple.com/in/artist/outstation/1078159047",
+      "mystreamcountUrl": "https://www.mystreamcount.com/track/2DzSYOTW6zYwLyzjReBBee",
+      "streamcloutUrl": "https://streamclout.io/track/kthy/2DzSYOTW6zYwLyzjReBBee",
+      "releaseType": "Acoustic / Alt",
+      "project": "You Are Now Heading: OutStation (Mixtape Rework)",
+      "releaseDate": "2026-11-19",
+      "spotifyTotalLabel": "Mixtape Track 5 · Check StreamClout",
+      "spotifyPopularityScore": null,
+      "spotifyPeak": "You Are Now Heading: OutStation Track 5",
+      "youtubeViews": 76741,
+      "youtubeViewsLabel": "76.7K Audio",
+      "youtubeFormat": "Official Mixtape Audio",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9X5CUDXpXVE",
+      "youtubeVideos": [
+        {
+          "videoId": "9X5CUDXpXVE",
+          "label": "KTHY (Official Audio)",
+          "kind": "Audio",
+          "views": 76741,
+          "url": "https://www.youtube.com/watch?v=9X5CUDXpXVE"
+        }
+      ],
+      "verificationSource": "YouTube Live (2026-11-30) + Spotify",
+      "topMarkets": [
+        "Delhi NCR, IN",
+        "Mumbai, IN"
+      ]
+    }
+  ],
+  "audienceRegions": [
+    {
+      "id": "reg-india",
+      "name": "India (National)",
+      "country": "India",
+      "regionType": "Country",
+      "tier": "Primary Hub",
+      "topTracks": "Tum Se (#1 Viral), Kho Sa Gaya Hoon, Dilhaara",
+      "context": "Core streaming stronghold anchoring 820K+ Spotify monthly listeners and #1 Spotify Viral Charts India peak.",
+      "sourceLabel": "Spotify / Press"
+    },
+    {
+      "id": "reg-mumbai",
+      "name": "Mumbai, Maharashtra",
+      "country": "India",
+      "regionType": "City",
+      "tier": "Primary Hub",
+      "topTracks": "Tum Se, Kho Sa Gaya Hoon, Aaj Kal, Dilhaara",
+      "context": "Band studio headquarters; hosted major pop-up gatherings and 11-city bus tour kickoffs.",
+      "sourceLabel": "The Times of India / Represent"
+    },
+    {
+      "id": "reg-delhi",
+      "name": "Delhi NCR",
+      "country": "India",
+      "regionType": "City",
+      "tier": "Primary Hub",
+      "topTracks": "Kho Sa Gaya Hoon, Kuch Toh Hai Yahan, Tum Se",
+      "context": "Top North Indian metro streaming hub and key tour/campus activation market.",
+      "sourceLabel": "Tour & Press Coverage"
+    },
+    {
+      "id": "reg-bengaluru",
+      "name": "Bengaluru, Karnataka",
+      "country": "India",
+      "regionType": "City",
+      "tier": "Primary Hub",
+      "topTracks": "Kho Sa Gaya Hoon, Tum Se (Acoustic), Dil Ke Apne Paas",
+      "context": "Leading South Indian indie/I-Pop streaming hub with strong acoustic and electronic catalog retention.",
+      "sourceLabel": "Metro Press Coverage"
+    },
+    {
+      "id": "reg-guwahati",
+      "name": "Guwahati, Assam",
+      "country": "India",
+      "regionType": "City",
+      "tier": "Active Tour / Pop-Up Hub",
+      "topTracks": "Aaj Kal, Dilhaara, Tum Se",
+      "context": "Standout Northeast tour & pop-up market drawing large \"Passengers\" fan turnouts and heavy press coverage.",
+      "sourceLabel": "India Today NE / Guwahati Times"
+    },
+    {
+      "id": "reg-hyderabad",
+      "name": "Hyderabad, Telangana",
+      "country": "India",
+      "regionType": "City",
+      "tier": "Active Tour / Pop-Up Hub",
+      "topTracks": "homecoming, Tum Se, Kho Sa Gaya Hoon",
+      "context": "Shayan Pattem’s hometown and active youth streaming metro.",
+      "sourceLabel": "Tour & Press Coverage"
+    },
+    {
+      "id": "reg-diaspora-uae",
+      "name": "United Arab Emirates",
+      "country": "UAE",
+      "regionType": "Country",
+      "tier": "Diaspora Market",
+      "topTracks": "Tum Se, Dilhaara",
+      "context": "Key Gulf diaspora streaming market reached via YouTube Music Foundry 2026 & Apple Music Indian Pop shelves.",
+      "sourceLabel": "YouTube Music Foundry / Apple Music"
+    },
+    {
+      "id": "reg-diaspora-us-uk",
+      "name": "United States & United Kingdom",
+      "country": "US / UK",
+      "regionType": "Country",
+      "tier": "Diaspora Market",
+      "topTracks": "Tum Se, Dilhaara, Dil Ke Apne Paas",
+      "context": "International pop and South Asian diaspora discovery driven by Republic Records / YouTube Music Foundry global support.",
+      "sourceLabel": "Rolling Stone India / Billboard"
+    }
+  ],
+  "chartPlacements": [
+    {
+      "id": "chart-spotify-viral",
+      "workTitle": "Tum Se",
+      "workType": "Song",
+      "platform": "Spotify",
+      "chartName": "Spotify Viral 50 India",
+      "placement": "#1 Peak",
+      "status": "Charted / Peaked",
+      "region": "India",
+      "dateChecked": "2025-12-02",
+      "notes": "Climbed to #1 on Spotify Viral Charts in India within two weeks of debut release.",
+      "sourceLabel": "Represent / Musiculture",
+      "sourceUrl": "https://representmgmt.in"
+    },
+    {
+      "id": "chart-spotify-dilhaara",
+      "workTitle": "Dilhaara",
+      "workType": "Song",
+      "platform": "Spotify",
+      "chartName": "OutStation Spotify Artist Top 10 & Track Counters",
+      "placement": "#4 Most Popular · 1.10M+ YouTube MV",
+      "status": "Charted / Peaked",
+      "region": "India / Global",
+      "dateChecked": "2026-11-30",
+      "notes": "Focus mixtape single ranked #4 on OutStation’s Spotify Popular list with direct Soundcharts & StreamClout tracking.",
+      "sourceLabel": "Soundcharts / StreamClout",
+      "sourceUrl": "https://app.soundcharts.com/app/song/9564f08c-41df-45fd-b5ab-0dc73724ead8/trends"
+    },
+    {
+      "id": "chart-spotify-catalog",
+      "workTitle": "Kho Sa Gaya Hoon",
+      "workType": "Song",
+      "platform": "Spotify",
+      "chartName": "OutStation Spotify Artist Top 10 Popular",
+      "placement": "#1 Artist Popularity (Score 58/100)",
+      "status": "Charted / Peaked",
+      "region": "India / Global",
+      "dateChecked": "2026-11-30",
+      "notes": "Currently OutStation’s #1 track on Spotify Artist Popularity alongside Tum Se (58/100).",
+      "sourceLabel": "Spotify / stats.fm",
+      "sourceUrl": "https://open.spotify.com/artist/1mPbly9dEPJVrAGPkkgAgH"
+    },
+    {
+      "id": "chart-apple-mixtape",
+      "workTitle": "You Are Now Heading: OutStation",
+      "workType": "Album / Mixtape",
+      "platform": "Apple Music",
+      "chartName": "Apple Music India Catalog & Top 50 Check",
+      "placement": "12-Track Mixtape Live (Outside India Top 50)",
+      "status": "Active Editorial / Catalog",
+      "region": "India / Global",
+      "dateChecked": "2026-11-30",
+      "notes": "Official 12-song debut mixtape live on Apple Music (Artist ID 1078159047); live-checked against Apple Music India Top 50.",
+      "sourceLabel": "Apple Music",
+      "sourceUrl": "https://music.apple.com/in/artist/outstation/1078159047"
+    },
+    {
+      "id": "chart-billboard-feature",
+      "workTitle": "You Are Now Heading: OutStation / Tum Se",
+      "workType": "Album / Mixtape",
+      "platform": "Billboard",
+      "chartName": "Billboard India / Global Editorial Watch",
+      "placement": "Billboard Spotlight (Outside Hot 100 / India Top 25)",
+      "status": "Monitoring / Uncharted",
+      "region": "Global / India",
+      "dateChecked": "2026-11-30",
+      "notes": "Profiled by Billboard as \"India’s first globally impactful pop boy band\"; monitored for Billboard India Songs entry.",
+      "sourceLabel": "Billboard / Represent",
+      "sourceUrl": "https://representmgmt.in"
+    },
+    {
+      "id": "chart-youtube-foundry",
+      "workTitle": "Dilhaara & Tum Se",
+      "workType": "Song",
+      "platform": "YouTube",
+      "chartName": "YouTube Music Foundry Class of 2026",
+      "placement": "1.10M Dilhaara MV · 6.20M Tum Se Total YT",
+      "status": "Charted / Peaked",
+      "region": "Global",
+      "dateChecked": "2026-11-30",
+      "notes": "One of 4 Indian acts selected for YouTube Music’s global Foundry 2026 incubator.",
+      "sourceLabel": "YouTube / Rolling Stone India",
+      "sourceUrl": "https://www.youtube.com/channel/UCRiaNJzUFL63WPC8Ues0j4g"
+    },
+    {
+      "id": "chart-shazam-dilhaara",
+      "workTitle": "Dilhaara / Tum Se / Kho Sa Gaya Hoon",
+      "workType": "Song",
+      "platform": "Shazam",
+      "chartName": "Shazam Discovery & Regional Charts",
+      "placement": "Active Shazam Discovery Tracking",
+      "status": "Active Editorial / Catalog",
+      "region": "India",
+      "dateChecked": "2026-11-30",
+      "notes": "Tracked via Shazam audio recognition across Indian metro radio and pop-ups.",
+      "sourceLabel": "Shazam",
+      "sourceUrl": "https://www.shazam.com"
+    }
+  ],
+  "awards": [
+    {
+      "id": "yt-foundry-2026",
+      "title": "YouTube Music Foundry — Class of 2026",
+      "organization": "YouTube Music Global",
+      "category": "Incubator",
+      "status": "Selected",
+      "date": "2026-07-15",
+      "projectOrWork": "Global Independent Artist Cohort",
+      "summary": "Selected as one of four Indian acts (alongside Antara & Ankita Nandy, Garvit-Priyansh, and Damini Bhatla) for YouTube Music’s global Foundry program.",
+      "sourceLabel": "Rolling Stone India",
+      "sourceUrl": "https://rollingstoneindia.com"
+    },
+    {
+      "id": "spotify-viral-1",
+      "title": "#1 on Spotify Viral Charts India",
+      "organization": "Spotify India",
+      "category": "Chart Milestone",
+      "status": "Achieved",
+      "date": "2025-12-02",
+      "projectOrWork": "Tum Se (Debut Single)",
+      "summary": "Reached #1 on the Spotify Viral Charts in India within two weeks of their November 18, 2025 debut, surpassing 6M+ cumulative streams.",
+      "sourceLabel": "Represent / Musiculture",
+      "sourceUrl": "https://representmgmt.in"
+    },
+    {
+      "id": "grazia-fashion-awards",
+      "title": "Grazia Fashion Awards — Featured Live Performance",
+      "organization": "Grazia India",
+      "category": "Live Showcase",
+      "status": "Performed",
+      "date": "2026-04-10",
+      "projectOrWork": "Live Awards Stage Set",
+      "summary": "Performed live at the Grazia Fashion Awards, marking one of the band’s major mainstream awards-stage appearances.",
+      "sourceLabel": "YouTube / Grazia India",
+      "sourceUrl": "https://youtube.com"
+    },
+    {
+      "id": "billboard-spotlight",
+      "title": "Billboard Feature: \"India’s First Globally Impactful Pop Boy Band\"",
+      "organization": "Billboard & Billboard India",
+      "category": "Press & Editorial",
+      "status": "Featured",
+      "date": "2026-05-22",
+      "projectOrWork": "Global I-Pop Spotlight",
+      "summary": "Highlighted by Billboard following their rapid viral run and Visva/Republic Records international backing.",
+      "sourceLabel": "Represent Mgmt",
+      "sourceUrl": "https://representmgmt.in"
+    },
+    {
+      "id": "elle-forbes-rolling-stone",
+      "title": "ELLE India, Forbes & Rolling Stone India Features",
+      "organization": "ELLE India / Forbes / Rolling Stone India",
+      "category": "Press & Editorial",
+      "status": "Featured",
+      "date": "2026-09-18",
+      "projectOrWork": "ELLE Mic Drop & Boyband Profiles",
+      "summary": "Profiled across ELLE Mic Drop, Forbes, and Rolling Stone India on building a modern five-member Indian pop boy band from outside Mumbai.",
+      "sourceLabel": "Forbes / ELLE India",
+      "sourceUrl": "https://forbes.com"
+    },
+    {
+      "id": "cosmopolitan-tmm",
+      "title": "Cosmopolitan India & TMM India Features",
+      "organization": "Cosmopolitan India / TMM",
+      "category": "Press & Editorial",
+      "status": "Featured",
+      "date": "2026-10-08",
+      "projectOrWork": "Gen-Z Pop & Fashion Crossover",
+      "summary": "Featured interviews detailing the band’s chemistry, regional roots, and 2026 release roadmap.",
+      "sourceLabel": "Cosmopolitan India",
+      "sourceUrl": "https://cosmopolitan.in"
+    },
+    {
+      "id": "mixtape-anniversary",
+      "title": "1st Anniversary Mixtape: You Are Now Heading: OutStation",
+      "organization": "Visva Records / Republic Records",
+      "category": "Chart Milestone",
+      "status": "Achieved",
+      "date": "2026-11-19",
+      "projectOrWork": "12-Track Debut Mixtape",
+      "summary": "Released their 12-track debut mixtape celebrating one year since Tum Se, introducing qawwali-pop (Dilhaara) and Afro-electronic (Dil Ke Apne Paas).",
+      "sourceLabel": "Apple Music",
+      "sourceUrl": "https://music.apple.com/in/artist/outstation/1078159047"
+    }
+  ],
+  "updates": [
+    {
+      "id": "yt-live-1796056120328",
+      "date": "2026-11-30",
+      "category": "YouTube",
+      "headline": "Dilhaara MV live at 1,095,816 YouTube views (#4 on OutStation Spotify)",
+      "detail": "Dilhaara sits at #4 on OutStation’s Spotify Popular list with 1,095,816 Official MV views (1,367,956 combined with Official Audio) as catalog live YouTube views reach 15,977,773.",
+      "metricTag": "#4 Spotify · 1,095,816 MV Views",
+      "sourceName": "YouTube Live + Spotify",
+      "sourceUrl": "https://www.youtube.com/watch?v=2w3zFFzKyjU",
+      "isLiveGrounded": true
+    },
+    {
+      "id": "upd-1",
+      "date": "2026-11-30",
+      "category": "YouTube",
+      "headline": "Dilhaara MV passes 1.09M views as official YouTube catalog tops 14.3M+ live views",
+      "detail": "Live YouTube view tracking confirms 1,094,810+ Official MV views (plus 271,954+ Official Audio views) on Dilhaara alongside 6.20M+ across Tum Se uploads and 2.26M+ across Kho Sa Gaya Hoon.",
+      "metricTag": "1.09M+ Dilhaara MV",
+      "sourceName": "YouTube Live (@weareoutstation)",
+      "sourceUrl": "https://www.youtube.com/watch?v=2w3zFFzKyjU"
+    },
+    {
+      "id": "upd-social-x-ig",
+      "date": "2026-11-29",
+      "category": "Socials & Community",
+      "headline": "\"let’s take dilhaara to the charts\" hookstep wave spreads across IG, X & Shorts",
+      "detail": "OutStation (@weareoutstation) rallied Passengers on Instagram, X/Twitter, and YouTube Shorts with the Dilhaara hookstep challenge while international pop crossover threads sparked viral X discussion.",
+      "metricTag": "@weareoutstation · X & IG",
+      "sourceName": "X / Instagram / Times of India",
+      "sourceUrl": "https://x.com/weareoutstation"
+    },
+    {
+      "id": "upd-discord",
+      "date": "2026-11-29",
+      "category": "Socials & Community",
+      "headline": "Passengers Discord community (\"Station TTT\") surpasses 1,620+ members",
+      "detail": "Fans coordinate streaming goals, Dilhaara chart pushes, and tour pop-up meetups inside the Station TTT Discord server alongside @weareoutstation on Instagram and Snapchat.",
+      "metricTag": "1,623+ Discord Members",
+      "sourceName": "Discord Station TTT",
+      "sourceUrl": "https://discord.com/invite/uksduyFQHS"
+    },
+    {
+      "id": "upd-2",
+      "date": "2026-11-28",
+      "category": "Spotify",
+      "headline": "OutStation surpasses 820,000+ Spotify monthly listeners & 59,320+ followers",
+      "detail": "Recent Spotify index data reflects 820,000+ monthly listeners alongside 59,320+ live followers and 50/100 artist popularity following the debut mixtape release.",
+      "metricTag": "820K+ Listeners · 59.3K Followers",
+      "sourceName": "Spotify / stats.fm",
+      "sourceUrl": "https://open.spotify.com/artist/1mPbly9dEPJVrAGPkkgAgH"
+    },
+    {
+      "id": "upd-3",
+      "date": "2026-11-19",
+      "category": "Release",
+      "headline": "12-track debut mixtape \"You Are Now Heading: OutStation\" drops on Apple Music & Spotify",
+      "detail": "Released via Visva Records / Republic Records to mark one year since debut, pairing new singles Dilhaara and Dil Ke Apne Paas with alternate cuts Aaj/Kal, Home//Coming, and KTHY.",
+      "metricTag": "12-Track Mixtape",
+      "sourceName": "Apple Music",
+      "sourceUrl": "https://music.apple.com/in/artist/outstation/1078159047"
+    },
+    {
+      "id": "upd-5",
+      "date": "2026-07-15",
+      "category": "Awards & Press",
+      "headline": "Selected for YouTube Music Foundry Class of 2026",
+      "detail": "OutStation was named one of four Indian acts in the global YouTube Music Foundry cohort, profiled by Rolling Stone India.",
+      "metricTag": "YouTube Music Foundry 2026",
+      "sourceName": "Rolling Stone India",
+      "sourceUrl": "https://rollingstoneindia.com"
+    }
+  ],
+  "latestVideos": [
+    {
+      "videoId": "xHsDfmPzt3k",
+      "title": "let’s take dilhaara to the charts, shall we????",
+      "published": "2026-11-29T13:03:52+00:00",
+      "views": 10629,
+      "url": "https://www.youtube.com/watch?v=xHsDfmPzt3k",
+      "thumbnailUrl": "https://i.ytimg.com/vi/xHsDfmPzt3k/hqdefault.jpg"
+    },
+    {
+      "videoId": "Pd54sOQlUkA",
+      "title": "Dilhaara jam documentary",
+      "published": "2026-11-28T07:58:14+00:00",
+      "views": 35601,
+      "url": "https://www.youtube.com/watch?v=Pd54sOQlUkA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Pd54sOQlUkA/hqdefault.jpg"
+    },
+    {
+      "videoId": "9xf8BV0auak",
+      "title": "Aaj Kal Rewritten Our Way #outstation #shorts #trending",
+      "published": "2026-11-27T13:20:38+00:00",
+      "views": 56893,
+      "url": "https://www.youtube.com/watch?v=9xf8BV0auak",
+      "thumbnailUrl": "https://i.ytimg.com/vi/9xf8BV0auak/hqdefault.jpg"
+    },
+    {
+      "videoId": "w_1lRtHxPPU",
+      "title": "Whichever school/college spams this comment section the most is next gang",
+      "published": "2026-11-24T12:32:11+00:00",
+      "views": 57206,
+      "url": "https://www.youtube.com/watch?v=w_1lRtHxPPU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/w_1lRtHxPPU/hqdefault.jpg"
+    },
+    {
+      "videoId": "wGkNG-RhWek",
+      "title": "Put Dil ke apne paas on loooooop!!",
+      "published": "2026-11-24T05:41:06+00:00",
+      "views": 29628,
+      "url": "https://www.youtube.com/watch?v=wGkNG-RhWek",
+      "thumbnailUrl": "https://i.ytimg.com/vi/wGkNG-RhWek/hqdefault.jpg"
+    },
+    {
+      "videoId": "seFSyzKfs-g",
+      "title": "we've shown you how we do Dilhaara, now let's see how you do it!!",
+      "published": "2026-11-21T13:35:51+00:00",
+      "views": 44517,
+      "url": "https://www.youtube.com/watch?v=seFSyzKfs-g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/seFSyzKfs-g/hqdefault.jpg"
+    },
+    {
+      "videoId": "XPhWGLBZdR4",
+      "title": "we’ve made cinema w this one. put the Dilhaara MV on loooooop!",
+      "published": "2026-11-21T06:37:28+00:00",
+      "views": 85878,
+      "url": "https://www.youtube.com/watch?v=XPhWGLBZdR4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/XPhWGLBZdR4/hqdefault.jpg"
+    },
+    {
+      "videoId": "IMu9ReTSVVw",
+      "title": "So d’you think OS could dance?? Dilhaara MV out now!!!",
+      "published": "2026-11-20T12:47:20+00:00",
+      "views": 113508,
+      "url": "https://www.youtube.com/watch?v=IMu9ReTSVVw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/IMu9ReTSVVw/hqdefault.jpg"
+    },
+    {
+      "videoId": "2w3zFFzKyjU",
+      "title": "OutStation - Dilhaara (Official Music Video) | New Song 2026",
+      "published": "2026-11-20T12:30:06+00:00",
+      "views": 1095816,
+      "url": "https://www.youtube.com/watch?v=2w3zFFzKyjU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/2w3zFFzKyjU/hqdefault.jpg"
+    },
+    {
+      "videoId": "UQmg2BbmYQA",
+      "title": "YOU ARE NOW HEADING OUTSTATION OUT TONIGHT!!!",
+      "published": "2026-11-19T12:21:05+00:00",
+      "views": 28281,
+      "url": "https://www.youtube.com/watch?v=UQmg2BbmYQA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/UQmg2BbmYQA/hqdefault.jpg"
+    },
+    {
+      "videoId": "jdKPk6qV93c",
+      "title": "confused? yes.",
+      "published": "2026-11-18T15:53:34+00:00",
+      "views": 36295,
+      "url": "https://www.youtube.com/watch?v=jdKPk6qV93c",
+      "thumbnailUrl": "https://i.ytimg.com/vi/jdKPk6qV93c/hqdefault.jpg"
+    },
+    {
+      "videoId": "7_keE_ZfGWE",
+      "title": "Mashaal prefers not to speak",
+      "published": "2026-11-18T15:34:42+00:00",
+      "views": 28667,
+      "url": "https://www.youtube.com/watch?v=7_keE_ZfGWE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/7_keE_ZfGWE/hqdefault.jpg"
+    },
+    {
+      "videoId": "4QesB3PgfGQ",
+      "title": "thala for a reason. bhuvan shetty for a reason.",
+      "published": "2026-11-18T14:52:05+00:00",
+      "views": 135376,
+      "url": "https://www.youtube.com/watch?v=4QesB3PgfGQ",
+      "thumbnailUrl": "https://i.ytimg.com/vi/4QesB3PgfGQ/hqdefault.jpg"
+    },
+    {
+      "videoId": "-9ZKySuwpmE",
+      "title": "pop culture heritage",
+      "published": "2026-11-18T14:29:33+00:00",
+      "views": 36941,
+      "url": "https://www.youtube.com/watch?v=-9ZKySuwpmE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/-9ZKySuwpmE/hqdefault.jpg"
+    },
+    {
+      "videoId": "hNrtekwqbqI",
+      "title": "we think we are a special one",
+      "published": "2026-11-18T14:28:40+00:00",
+      "views": 57356,
+      "url": "https://www.youtube.com/watch?v=hNrtekwqbqI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/hNrtekwqbqI/hqdefault.jpg"
+    }
+  ],
+  "pressArticles": [
+    {
+      "id": "news-0-2026-11-29-Indian boy",
+      "title": "Indian boy band OutStation faces racist remarks after Dilhaara finds international audience, fans call out stereotypes",
+      "source": "شبكة تواصل الإخبارية",
+      "publishedAt": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFclozUjF2TWsxN3o4NHY4Y2JpVnd6RjZMLVp0TEh1X2Y0YkRRZnVxR1VqZUFpSDFqcVFpWnBsNUNmU0tpYUYzMmpnbUZkNHpNV0hz?oc=5"
+    },
+    {
+      "id": "news-2-2026-11-29-‘Doesn’t s",
+      "title": "‘Doesn’t smell like curry’: Racist remarks against OutStation draws fury from Passengers as Dilhaara gains international attention",
+      "source": "Indiatimes",
+      "publishedAt": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPOWlkM0docHN4aFM5dUZlak1wajJUZEhzajVuZVJtNUhLdFMwVEx3QmxIWXRla0RjOGc1bm1TbXRfRVBwc01ZRzdna1VpVm81QzAzeXN0YjByUzZTZ2VCT1lLTVRuN3lydVhiZGVUY3VUbHR5RnVJd19abHJqbXFkcjQ2R2tfN0xJRkxVb2hFLXBvTFVva0VqR1NfaDVuVTloUVZENjVHMUQxZWJ0a2xFbk9YX290ZEhuZDFoc3VWTDFHS1YzZnBVUjZfZzF5WmFSM1hrMURVMWhEZVIwVm1hdWJYVGRuYmthRnhHbVhfaFdmZ0h3Ti1ELTJmT1ZWZ0p6dFg1ZDE2ZS1sSmFnaWJsQ2RPY0V3NmtycXU0d09n0gGeAkFVX3lxTE85aWQzR2hwc3hoUzl1RmVqTXBqMlRkSHNqNW5lUm01SEt0UzBUTHdCbEhZdGVrRGM4ZzVubVNtdF9FUHBzTVlHN2drVWlWbzVDMDN5c3RiMHJTNlNnZUJPWUtNVG43eXJ1WGJkZVRjdVRsdHlGdUl3X1pscmptcWRyNDZHa183TElGTFVvaEUtcG9MVW9rRWpHU19oNW5VOWhRVkQ2NUcxRDFlYnRrbEVuT1hfb3RkSG5kMWhzdVZMMUdLVjNmcFVSNl9nMXlaYVIzWGsxRFUxaERlUjBWbWF1YlhUZG5ia2FGeEdtWF9oV2ZnSHdOLUQtMmZPVlZnSnp0WDVkMTZlLWxKYWdpYmxDZE9jRXc2a3JxdTR3T2c?oc=5"
+    },
+    {
+      "id": "news-3-2026-11-26-Who are Ou",
+      "title": "Who are OutStation? Indian boy band behind Dilhaara and Tum Se leaves social media in a frenzy with debut mixtape",
+      "source": "Indiatimes",
+      "publishedAt": "2026-11-26",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSmdsYUxyUzFjSkQyNDc0SER5ekZnSW9OVlEzclpvTUdqX09LMVFBQk9lMlNraXhFdzhJLTBSSzB5VjdzTDl2YlZpelhWUVEwOTBSZUwwelJIZ25GSHNTajhPRjgzVDNYQnJ4eWJ2cmQ0aHlTUk1yUDlBaUNCai1ZY29DcFlRSXlXd2hoQ25LSXczaWpnT0lqSVd1QkRjUXRhM0dfZDM1cXlYOUQwZThSUENxUUlrTlpZTzRscWJ1VjNoak1sVDdEZ0tTUER6NTcyU2RJSnItdERXcjEtVFp6RUtURmxzMGlzcEdmbURIc2V5TThQYXhFY1lJaXNSX09oZlNvcWp30gGLAkFVX3lxTFB3XzlpaXJ1ZjVrS09SbXMxUE1qandUOTRkbWJyOWFPMS0yajNzb1BKekhINUVkZmp4TXJEUVVEWjlLa1JlU0ZOcnpEbGVFUEpHaFdKV3hfSGlVcEc2am1uVmJVa0p2LUtJZzBOdjNCeHJ4c2MxR1d4M0dmem5Tb3gwSWJWellmX2VpUEpEUm9ReHVaTl9vcTY1VldDOEdqWjczbDRTMFRrbXFQcW05ckVNampibkVlTW5kZW85akdiRXk5aDFDMXlWM3NZRkl2REhIYlVGa1RNY2xzbHFTZHE4aXl3emx6WkJWdU53MGk2cmxHYUMxeW9FTnpiOVdlYlNFekQ4Y0JsRUl0VQ?oc=5"
+    },
+    {
+      "id": "news-5-2026-06-01-Boyband Ou",
+      "title": "Boyband Outstation opens up about Aaj Kal, longing and life away from home",
+      "source": "IndulgExpress",
+      "publishedAt": "2026-06-01",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSUotSjNELURfUE91d1VLeWozWFpYN3IyTGl4SWQ0R1IxOGctWGc3cEtvTklneV9hQUpwZWlDMW1SRDFIUVp1MFdOOURfYVBiUDZFZ2UzRXNxdER5a2EzZGR0TFJIcHRJWlA5Q2R1b29DdzJDRkNIbk9SbXo1cVprWGZ1d0p0d2hjeTJXQnZxQmVZX2twTjNNSUtnR2d1VFlYUTBDTThhbnIyYVRoT1FDU2VURFhtRnZXTGtIVTJSd2NHUzZHdUFPa9IB1gFBVV95cUxOY1FTSF9ubjZPNnJjZlM2Tkt0UmJEaUlSSDZnZ3N1NUtFeEI1MXl0N056YlgyUk1INjF3dzU3c1Q1SVJCYXdONzRLTzZWbGViSnBjRnR1N05IMjFLNlNCZGtZclB6TDdHbXgwblJKcWh4WENobEpuMXBjdXVQNEc5ZU5Qb2pTTC1RcVlDbEc2R3pybzB6SjNZbUhDZXc3cEhoNzBiaklRcklMaVUyNGtFa0JzS1AwaWI3WVZpZ2doQTRTTEMyZWwwUk1Lb01zZkhyRHNLM0p3?oc=5"
+    },
+    {
+      "id": "news-5-2026-04-13-Outstation",
+      "title": "Outstation: The boy band mixing global pop with a desi identity",
+      "source": "Indiatimes",
+      "publishedAt": "2026-04-13",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX28xbzRmblFpVS1wWHFXV0dpajJrUXBWalo1NUdTQlpQUDdnc0NiNV9nUy05aEhtdEVmSVpGU0VTOXRMM3dpMFg0RjNJRlZVMnpJaWFhcUtBcTJkN3dtczZ6UC1FbE42QzRDSVkzWGM3RFFGS2p0MjdpYkJ6b0E0V2EydUF1SXY0cVNFT0h4NUVReEFXZkx2bHVnemk2OFhGNVlpbzlPaWZNR2tEYWd4WkpMRVZ5OFhMVng3MjVNZDA3cVXSAcgBQVVfeXFMUEVZR3ZoVHA5ZVlnUzI5YzY4VlBiX3otb0stWTR6dm5kNENDYVRtNDdpRFd4S1ZjcG1BZGJwRHNseXdseEl5V2F1UXduOENuTUVOWE9LY2ZKYUdOdjBPd0F4NlM1emVNZkN2YVE0WXRXY3BCX3hVV0xFNkJwdGlZMmRzbld0MlNZd2twX0VvSkVvajU2TjVvSks2S2Y0c3B1U0phNUJJSDlpZ0ZtcmRzSkstVVRycE41VWJsSTJFaUhJUENYMlo2c1Y?oc=5"
+    },
+    {
+      "id": "news-2-2026-04-12-ELLE Mic D",
+      "title": "ELLE Mic Drop: In Conversation With The Indian Boy Band, OutStation",
+      "source": "ELLE India",
+      "publishedAt": "2026-04-12",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01S29tWVJRY2RXSExhNV91ME5RYVNkZmlUMDlJRkRBYy05MWVKdDR3WW1udUhNcFQ4bW16ZUUwcW1fTTJzM0xIYU1sMVNtVE5RZER6d2dnejUwblpWclU5bHZkaENpS1lEOVVKUDZR?oc=5"
+    },
+    {
+      "id": "news-4-2026-04-08-After ‘Tum",
+      "title": "After ‘Tum Se’ Fever, OutStation Returns with ‘Aaj Kal’—and 10,000 Voices Singing Along",
+      "source": "The Times of India",
+      "publishedAt": "2026-04-08",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTW1MMnBhZUpkamx3VVppdGlGcUk2aFpZVEtYbUtLWE5ieE5sRjk1MFN4cERKS19oQ0lYLS1oV0dzQk40YkxmenpFekNaQ3l3TkpRakM3UVBnemFqOVVjLUo5NGh0VE5McG9MNVRueW1kVmhJQW9DcGpPM3hQQkR6NEJWUzhxaXp5UUxvUldoSlQxb280dGdqblpTTVJ2elRVOElKT3hLWXFFN0tlb3Zfc3o3OVFqU2QzLUlzekJQdmROVTBQM2JzS01odHNFOERPTDdNbU9rUWcwVUZxYkc5YmFCVDJHemQ1ajFPbG5ta2tfZzN6b2fSAfsBQVVfeXFMT1hlZkRoel92b19EX2dWNWNDYVZCUElXeDNSbDJpRkNLd3VUS1gzM1R4dWxOYU1GV0dNSzlJMHlBOEg1SktvMjVpVGJJRng2VFdKTThBNmZLN3FTTUJzVmZQclFxZDFtRnNQN1pucmpKTmxDYXlsa2JuVDcydjhrMTNnMEpuZ1dqWDUzT3RpWm82NUJaUmJnNlEwVWNwampkc1ZrdGlCbk9OdUp3cGZ5dXMzRDdqcnVOZzNSZDM1SktaQ010NjZmSnNCV05QNFpVQUU5TjhQTlptQ0JoMVlTZ2p3ZUNhVHk1aHBiNHEyWG05Y0ptYjU1cjNIeEE?oc=5"
+    },
+    {
+      "id": "news-1-2026-04-07-Teen boy b",
+      "title": "Teen boy band OutStation releases second single ‘Aaj Kal’",
+      "source": "MediaBrief",
+      "publishedAt": "2026-04-07",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uVDM3dVk4S3hocGh1ZDBvT3RZUmtjNk5ORHV1S2N1MmEyU01RS1Bfd0JHZi0yWEE3M0FkTVVRUklxM1RaWlBkRFlOUWphNFlnSk5TdXNpZjJxejRfVzFaRXNmNlJBMFoxcDAyN1FPaXhpUkk?oc=5"
+    }
+  ],
+  "discordStatus": {
+    "serverName": "Station TTT",
+    "inviteUrl": "https://discord.com/invite/uksduyFQHS",
+    "memberCount": 1623,
+    "onlineCount": 65,
+    "description": "A place for india's newest boy band OutStation's Passengers to have a peaceful journey!(filled with teas and laughs ofc)",
+    "lastCheckedIso": "2026-11-30T16:28:31.207Z"
+  },
+  "socialUpdates": [
+    {
+      "id": "soc-x-viral",
+      "platform": "X (Twitter)",
+      "handle": "@weareoutstation",
+      "date": "2026-11-29",
+      "title": "Dilhaara & mixtape discussions surge across X/Twitter",
+      "summary": "Official updates from @weareoutstation plus viral fan clips of Dilhaara sparking international pop crossover praise and Passengers fan threads.",
+      "metricOrTag": "X Official & Search",
+      "url": "https://x.com/search?q=%22OutStation%22%20OR%20%40weareoutstation%20OR%20Dilhaara&f=live"
+    },
+    {
+      "id": "soc-ig-reels",
+      "platform": "Instagram",
+      "handle": "@weareoutstation",
+      "date": "2026-11-29",
+      "title": "#Dilhaara hookstep challenge & studio jam reels",
+      "summary": "Members post behind-the-scenes mixtape reels, hookstep dance callouts, and studio jams alongside label updates from @visvarecordsindia.",
+      "metricOrTag": "Official IG",
+      "url": "https://www.instagram.com/weareoutstation/"
+    },
+    {
+      "id": "soc-discord",
+      "platform": "Discord",
+      "handle": "Station TTT (Passengers)",
+      "date": "2026-11-30",
+      "title": "Live Passengers streaming & chart-push hub",
+      "summary": "Active fan community server tracking Spotify/Apple Music listening parties, city pop-up news, and Dilhaara chart goals.",
+      "metricOrTag": "1,623 Members · 65 Online",
+      "url": "https://discord.com/invite/uksduyFQHS"
+    },
+    {
+      "id": "soc-snap",
+      "platform": "Snapchat",
+      "handle": "@weareoutstation",
+      "date": "2026-11-28",
+      "title": "Daily tour bus & rehearsal snaps",
+      "summary": "Official Snapchat story channel sharing quick studio check-ins and road clips across Indian tour stops.",
+      "metricOrTag": "Official Snap",
+      "url": "https://www.snapchat.com/t/ivo5KNfD"
+    },
+    {
+      "id": "soc-portal",
+      "platform": "Fan Portal",
+      "handle": "outstation.me",
+      "date": "2026-11-19",
+      "title": "Passengers Mailing List, Merch & Secret Drops",
+      "summary": "Official fan registration hub for upcoming mixtape pop-ups, merch alerts, and exclusive audio drops.",
+      "metricOrTag": "Official Site",
+      "url": "https://www.outstation.me/"
+    }
+  ],
+  "officialLinks": [
+    {
+      "label": "Instagram (@weareoutstation)",
+      "platform": "Instagram",
+      "handle": "@weareoutstation",
+      "url": "https://www.instagram.com/weareoutstation/"
+    },
+    {
+      "label": "X / Twitter (@weareoutstation)",
+      "platform": "X (Twitter)",
+      "handle": "@weareoutstation",
+      "url": "https://x.com/weareoutstation"
+    },
+    {
+      "label": "Passengers Discord (Station TTT)",
+      "platform": "Discord",
+      "handle": "Station TTT",
+      "url": "https://discord.com/invite/uksduyFQHS"
+    },
+    {
+      "label": "YouTube (@weareoutstation)",
+      "platform": "YouTube",
+      "handle": "@weareoutstation",
+      "url": "https://www.youtube.com/@weareoutstation"
+    },
+    {
+      "label": "Spotify Artist Profile",
+      "platform": "Spotify",
+      "handle": "OutStation",
+      "url": "https://open.spotify.com/artist/1mPbly9dEPJVrAGPkkgAgH"
+    },
+    {
+      "label": "StreamClout — OutStation Catalog",
+      "platform": "StreamClout",
+      "handle": "Track Counters",
+      "url": "https://streamclout.io/artist/outstation/1mPbly9dEPJVrAGPkkgAgH"
+    },
+    {
+      "label": "Soundcharts — Dilhaara Trends",
+      "platform": "Soundcharts",
+      "handle": "Song Trends",
+      "url": "https://app.soundcharts.com/app/song/9564f08c-41df-45fd-b5ab-0dc73724ead8/trends"
+    },
+    {
+      "label": "Apple Music Artist Page",
+      "platform": "Apple Music",
+      "handle": "OutStation",
+      "url": "https://music.apple.com/in/artist/outstation/1078159047"
+    },
+    {
+      "label": "Snapchat (@weareoutstation)",
+      "platform": "Snapchat",
+      "handle": "@weareoutstation",
+      "url": "https://www.snapchat.com/t/ivo5KNfD"
+    },
+    {
+      "label": "Official Fan Club (outstation.me)",
+      "platform": "Website",
+      "handle": "outstation.me",
+      "url": "https://www.outstation.me/"
+    }
+  ],
+  "spotifyTop10Order": [
+    "Kho Sa Gaya Hoon",
+    "Tum Se",
+    "Kuch Toh Hai Yahan",
+    "Dilhaara",
+    "Khoya",
+    "homecoming",
+    "Aaj Kal",
+    "Tum Se - Acoustic",
+    "Dil Ke Apne Paas",
+    "Aaj/Kal"
+  ],
+  "groundedSources": [
+    {
+      "title": "YouTube Official Channel & Live Video Counters — @weareoutstation",
+      "uri": "https://www.youtube.com/channel/UCRiaNJzUFL63WPC8Ues0j4g"
+    },
+    {
+      "title": "Spotify Artist Profile — OutStation Top 10 Popular",
+      "uri": "https://open.spotify.com/artist/1mPbly9dEPJVrAGPkkgAgH"
+    },
+    {
+      "title": "StreamClout — OutStation Catalog Counters",
+      "uri": "https://streamclout.io/artist/outstation/1mPbly9dEPJVrAGPkkgAgH"
+    },
+    {
+      "title": "Soundcharts — Dilhaara Trends",
+      "uri": "https://app.soundcharts.com/app/song/9564f08c-41df-45fd-b5ab-0dc73724ead8/trends"
+    },
+    {
+      "title": "Discord — Station TTT (OutStation Passengers)",
+      "uri": "https://discord.com/invite/uksduyFQHS"
+    },
+    {
+      "title": "Apple Music India Catalog & Top 50 RSS",
+      "uri": "https://music.apple.com/in/artist/outstation/1078159047"
+    }
+  ]
+}
